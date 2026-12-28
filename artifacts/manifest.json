@@ -1,0 +1,71 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-28T00:55:21Z",
+  "harness": {
+    "name": "minimal",
+    "model_api": "google-cloud/gemini-3.8-flash",
+    "tree": "f2692aef6b39e4aec35e812d1c831812d1528194654066ca6c7473e19cb4210c",
+    "files": {
+      ".gitignore": "100644 fda3ba9bfb473fac576abce66431240652b74131",
+      "LICENSE": "100644 f909fbf76d6c3e60364c8e60fb81b963b8d28184",
+      "README.md": "100644 b8afb2d566d911fdf926631184d6c9863a020a0f",
+      "requirements.txt": "100644 13ba6dbe5a230d71da63dd42ee49e86f580056dc",
+      "serve.py": "100644 6ff3a26363ece6ed6d7a8ed1b3f2113440e27263",
+      "submission.yaml": "100644 46e88b4d7f897dd4778a885fab116c4634805b75",
+      "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40"
+    },
+    "commit": "74d6fcf15f4d63258616d92a4673ad3a6c73a9de",
+    "dirty": false
+  },
+  "tasks": {
+    "data-hall-mep-routing": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "batch-1",
+      "trial": "data-hall-mep-routing__KanYVa9",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": "f2692aef6b39e4aec35e812d1c831812d1528194654066ca6c7473e19cb4210c",
+      "files": {},
+      "final_message": "3841fa7d518939169a060c87129a3600d3753e6a",
+      "deleted": [],
+      "skipped": []
+    },
+    "data-hall-mep-routing-offset": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "batch-1",
+      "trial": "data-hall-mep-routing-offset__tiHdH5V",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": "f2692aef6b39e4aec35e812d1c831812d1528194654066ca6c7473e19cb4210c",
+      "files": {},
+      "final_message": "3841fa7d518939169a060c87129a3600d3753e6a",
+      "deleted": [],
+      "skipped": []
+    },
+    "fire-test-validation-memo": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "batch-1",
+      "trial": "fire-test-validation-memo__5upNDNG",
+      "ended": "ok; graded again from its deliverables",
+      "reward": 1.0,
+      "tree": "f2692aef6b39e4aec35e812d1c831812d1528194654066ca6c7473e19cb4210c",
+      "files": {},
+      "final_message": "3841fa7d518939169a060c87129a3600d3753e6a",
+      "deleted": [],
+      "skipped": []
+    },
+    "landscape-sheet-revision": {
+      "run": "batch-2",
+      "trial": "landscape-sheet-revision__2xqeiVe",
+      "ended": "ok",
+      "reward": 1.0,
+      "tree": "f2692aef6b39e4aec35e812d1c831812d1528194654066ca6c7473e19cb4210c",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {},
+      "final_message": "3841fa7d518939169a060c87129a3600d3753e6a",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}
