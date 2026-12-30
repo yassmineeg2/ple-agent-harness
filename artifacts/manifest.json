@@ -1,7 +1,7 @@
 {
   "format": 1,
   "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-  "created": "2026-12-28T00:55:21Z",
+  "created": "2026-12-30T09:54:06Z",
   "harness": {
     "name": "minimal",
     "model_api": "google-cloud/gemini-3.8-flash",
@@ -15,22 +15,10 @@
       "submission.yaml": "100644 46e88b4d7f897dd4778a885fab116c4634805b75",
       "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40"
     },
-    "commit": "74d6fcf15f4d63258616d92a4673ad3a6c73a9de",
+    "commit": "3d2c2e2c07bc553721b8d2cf45a1bd58d3390bf9",
     "dirty": false
   },
   "tasks": {
-    "data-hall-mep-routing": {
-      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-      "run": "batch-1",
-      "trial": "data-hall-mep-routing__KanYVa9",
-      "ended": "ok",
-      "reward": 0.0,
-      "tree": "f2692aef6b39e4aec35e812d1c831812d1528194654066ca6c7473e19cb4210c",
-      "files": {},
-      "final_message": "3841fa7d518939169a060c87129a3600d3753e6a",
-      "deleted": [],
-      "skipped": []
-    },
     "data-hall-mep-routing-offset": {
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "run": "batch-1",
@@ -56,14 +44,26 @@
       "skipped": []
     },
     "landscape-sheet-revision": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "run": "batch-2",
       "trial": "landscape-sheet-revision__2xqeiVe",
       "ended": "ok",
       "reward": 1.0,
       "tree": "f2692aef6b39e4aec35e812d1c831812d1528194654066ca6c7473e19cb4210c",
-      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {},
       "final_message": "3841fa7d518939169a060c87129a3600d3753e6a",
+      "deleted": [],
+      "skipped": []
+    },
+    "data-hall-mep-routing": {
+      "run": "minimal-20261230-093935",
+      "trial": "data-hall-mep-routing__ThdF3YM",
+      "ended": "harness: NonZeroAgentExitCodeError",
+      "reward": 0.0,
+      "tree": "f2692aef6b39e4aec35e812d1c831812d1528194654066ca6c7473e19cb4210c",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {},
+      "final_message": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
       "deleted": [],
       "skipped": []
     }
