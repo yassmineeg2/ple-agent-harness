@@ -1,7 +1,7 @@
 {
   "format": 1,
   "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-  "created": "2026-12-30T09:54:06Z",
+  "created": "2026-12-31T11:32:41Z",
   "harness": {
     "name": "minimal",
     "model_api": "google-cloud/gemini-3.8-flash",
@@ -15,22 +15,10 @@
       "submission.yaml": "100644 46e88b4d7f897dd4778a885fab116c4634805b75",
       "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40"
     },
-    "commit": "3d2c2e2c07bc553721b8d2cf45a1bd58d3390bf9",
+    "commit": "3186e561bba5a0bb651bbf0e0abb424ff2c074ec",
     "dirty": false
   },
   "tasks": {
-    "data-hall-mep-routing-offset": {
-      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-      "run": "batch-1",
-      "trial": "data-hall-mep-routing-offset__tiHdH5V",
-      "ended": "ok",
-      "reward": 0.0,
-      "tree": "f2692aef6b39e4aec35e812d1c831812d1528194654066ca6c7473e19cb4210c",
-      "files": {},
-      "final_message": "3841fa7d518939169a060c87129a3600d3753e6a",
-      "deleted": [],
-      "skipped": []
-    },
     "fire-test-validation-memo": {
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "run": "batch-1",
@@ -55,15 +43,45 @@
       "deleted": [],
       "skipped": []
     },
+    "eor-review-corrections": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "minimal-20261231-103437",
+      "trial": "eor-review-corrections__mkgm9Mb",
+      "ended": "ok",
+      "reward": 0.029412,
+      "tree": "f2692aef6b39e4aec35e812d1c831812d1528194654066ca6c7473e19cb4210c",
+      "files": {
+        "filesystem/dc_structural__eor_revision__blind/output/submission.zip": "196598f42e16a822d2361c100b5b6a1c3998dd6f"
+      },
+      "final_message": "a090181304ea71e6073fdd62d6ccb6ff7537dab5",
+      "deleted": [],
+      "skipped": []
+    },
     "data-hall-mep-routing": {
-      "run": "minimal-20261230-093935",
-      "trial": "data-hall-mep-routing__ThdF3YM",
-      "ended": "harness: NonZeroAgentExitCodeError",
+      "run": "minimal-20261231-105959",
+      "trial": "data-hall-mep-routing__249qHWz",
+      "ended": "ok",
       "reward": 0.0,
       "tree": "f2692aef6b39e4aec35e812d1c831812d1528194654066ca6c7473e19cb4210c",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-      "files": {},
-      "final_message": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "files": {
+        "app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py": "4cf1bd0953862ca16cb05684f9c8d7b91b741f2f"
+      },
+      "final_message": "2aeb4510ae6559a15fc0018bbb59f3dcfbf3af76",
+      "deleted": [],
+      "skipped": []
+    },
+    "data-hall-mep-routing-offset": {
+      "run": "minimal-20261231-105959",
+      "trial": "data-hall-mep-routing-offset__p58Mide",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": "f2692aef6b39e4aec35e812d1c831812d1528194654066ca6c7473e19cb4210c",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "app/files/dc_model__hall_seed005_d100__mep_routing/output/solution.py": "9289e3048cde743c967766aa111021c0dd9e2ff4"
+      },
+      "final_message": "875c781c865827442e381c7250a4b6033526e584",
       "deleted": [],
       "skipped": []
     }
